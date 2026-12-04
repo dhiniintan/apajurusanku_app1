@@ -17,7 +17,7 @@ export const env = {
   masaBerlakuToken: process.env.JWT_MASA_BERLAKU ?? '8h',
   asalDiizinkan: (process.env.CORS_ASAL ?? 'http://localhost:3000').split(',').map((a) => a.trim()),
   sajikanFrontend: process.env.SAJIKAN_FRONTEND !== 'false',
-  folderUnggahan: path.join(akarBackend, 'unggahan'),
+  folderUnggahan: process.env.UPLOAD_DIR ?? path.join(akarBackend, 'unggahan'),
   folderFrontend: path.resolve(akarBackend, '../frontend'),
   adminAwal: {
     username: process.env.ADMIN_USERNAME ?? 'admin',
