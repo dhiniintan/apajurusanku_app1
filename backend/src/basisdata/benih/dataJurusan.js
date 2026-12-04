@@ -18,7 +18,7 @@ export const DAFTAR_JURUSAN = [
     lanjutKuliah: 'S1 Teknik Rekayasa, Vokasi, atau Politeknik Negeri',
   },
   {
-    kode: 'APHP',
+    kode: 'APHPT',
     nama: 'Agribisnis Pengolahan Hasil Pertanian',
     kodeRiasec: 'E, C',
     deskripsi: 'Belajar strategi penjualan, pemasaran digital, dan manajemen bisnis ritel.',
@@ -63,7 +63,7 @@ export const DAFTAR_JURUSAN = [
     lanjutKuliah: 'S1 Teknik Rekayasa, Vokasi, atau Politeknik Negeri',
   },
   {
-    kode: 'AP',
+    kode: 'AFP',
     nama: 'Airframe dan Powerplant',
     kodeRiasec: 'R, I',
     deskripsi: 'Belajar perawatan, perbaikan struktur, dan kelistrikan/avionik pesawat udara.',
@@ -99,7 +99,7 @@ export const DAFTAR_JURUSAN = [
     lanjutKuliah: 'S1 Teknik Rekayasa, Vokasi, atau Politeknik Negeri',
   },
   {
-    kode: 'A',
+    kode: 'ANM',
     nama: 'Animasi',
     kodeRiasec: 'A',
     deskripsi: 'Belajar seni kreatif, desain, dan produksi konten multimedia atau cetak.',
@@ -153,7 +153,7 @@ export const DAFTAR_JURUSAN = [
     lanjutKuliah: 'S1 Teknik Rekayasa, Vokasi, atau Politeknik Negeri',
   },
   {
-    kode: 'BDP',
+    kode: 'BDPP',
     nama: 'Bisnis Daring dan Pemasaran',
     kodeRiasec: 'E, C',
     deskripsi: 'Belajar strategi penjualan, pemasaran digital, dan manajemen bisnis ritel.',
@@ -189,7 +189,7 @@ export const DAFTAR_JURUSAN = [
     lanjutKuliah: 'S1 Teknik Rekayasa, Vokasi, atau Politeknik Negeri',
   },
   {
-    kode: 'B',
+    kode: 'BSN',
     nama: 'Busana',
     kodeRiasec: 'A, R',
     deskripsi: 'Mempelajari teknik desain, pembuatan pola, dan produksi busana/pakaian.',
@@ -306,7 +306,7 @@ export const DAFTAR_JURUSAN = [
     lanjutKuliah: 'S1 Teknik Rekayasa, Vokasi, atau Politeknik Negeri',
   },
   {
-    kode: 'KH',
+    kode: 'KSH',
     nama: 'Kesehatan Hewan',
     kodeRiasec: 'R, I',
     deskripsi: 'Mempelajari ilmu budidaya, pengolahan hasil, dan agribisnis di bidang agroteknologi.',
@@ -324,7 +324,7 @@ export const DAFTAR_JURUSAN = [
     lanjutKuliah: 'S1 Teknik Rekayasa, Vokasi, atau Politeknik Negeri',
   },
   {
-    kode: 'K',
+    kode: 'KLN',
     nama: 'Kuliner',
     kodeRiasec: 'R, E',
     deskripsi: 'Belajar teknik pengolahan makanan, penyajian, dan manajemen bisnis tata boga.',
@@ -351,7 +351,7 @@ export const DAFTAR_JURUSAN = [
     lanjutKuliah: 'S1 Teknik Rekayasa, Vokasi, atau Politeknik Negeri',
   },
   {
-    kode: 'LPKC',
+    kode: 'LPKCG',
     nama: 'Layanan Penunjang Keperawatan dan Caregiving',
     kodeRiasec: 'S, I',
     deskripsi: 'Mempelajari dasar ilmu kesehatan, perawatan pasien, dan pelayanan farmasi klinis.',
@@ -468,7 +468,7 @@ export const DAFTAR_JURUSAN = [
     lanjutKuliah: 'S1 Teknik Rekayasa, Vokasi, atau Politeknik Negeri',
   },
   {
-    kode: 'PS',
+    kode: 'PBS',
     nama: 'Perbankan Syariah',
     kodeRiasec: 'C, E',
     deskripsi: 'Mempelajari pencatatan pembukuan, pelaporan keuangan, dan layanan perbankan.',
@@ -486,7 +486,7 @@ export const DAFTAR_JURUSAN = [
     lanjutKuliah: 'S1 Teknik Rekayasa, Vokasi, atau Politeknik Negeri',
   },
   {
-    kode: 'P',
+    kode: 'PHT',
     nama: 'Perhotelan',
     kodeRiasec: 'S, E',
     deskripsi: 'Belajar manajemen akomodasi perhotelan, reservasi, dan pelayanan jasa pariwisata.',
@@ -513,7 +513,7 @@ export const DAFTAR_JURUSAN = [
     lanjutKuliah: 'S1 Teknik Rekayasa, Vokasi, atau Politeknik Negeri',
   },
   {
-    kode: 'PG',
+    kode: 'PGR',
     nama: 'Produksi Grafika',
     kodeRiasec: 'A',
     deskripsi: 'Belajar seni kreatif, desain, dan produksi konten multimedia atau cetak.',
@@ -558,7 +558,7 @@ export const DAFTAR_JURUSAN = [
     lanjutKuliah: 'S1 Teknik Rekayasa, Vokasi, atau Politeknik Negeri',
   },
   {
-    kode: 'TB',
+    kode: 'TBS',
     nama: 'Tata Busana',
     kodeRiasec: 'A, R',
     deskripsi: 'Mempelajari teknik desain, pembuatan pola, dan produksi busana/pakaian.',
@@ -603,7 +603,7 @@ export const DAFTAR_JURUSAN = [
     lanjutKuliah: 'S1 Teknik Rekayasa, Vokasi, atau Politeknik Negeri',
   },
   {
-    kode: 'TBKR',
+    kode: 'TBDKR',
     nama: 'Teknik Body Kendaraan Ringan',
     kodeRiasec: 'R, I',
     deskripsi: 'Mempelajari keahlian dan kompetensi terapan di bidang vokasional.',
@@ -747,7 +747,7 @@ export const DAFTAR_JURUSAN = [
     lanjutKuliah: 'S1 Teknik Rekayasa, Vokasi, atau Politeknik Negeri',
   },
   {
-    kode: 'TL',
+    kode: 'TLG',
     nama: 'Teknik Logistik',
     kodeRiasec: 'R, I',
     deskripsi: 'Mempelajari keahlian dan kompetensi terapan di bidang vokasional.',
@@ -801,7 +801,7 @@ export const DAFTAR_JURUSAN = [
     lanjutKuliah: 'S1 Teknik Rekayasa, Vokasi, atau Politeknik Negeri',
   },
   {
-    kode: 'TP',
+    kode: 'TPL',
     nama: 'Teknik Pengelasan',
     kodeRiasec: 'R, I',
     deskripsi: 'Mempelajari teknik produksi, fabrikasi logam, dan pengoperasian alat/mesin industri.',
@@ -854,4 +854,4 @@ export const DAFTAR_JURUSAN = [
     prospekKerja: 'Tenaga Ahli •	Usaha Layanan Wisata, Supervisor Industri, Wirausaha Mandiri',
     lanjutKuliah: 'S1 Teknik Rekayasa, Vokasi, atau Politeknik Negeri',
   },
-];
+];v
