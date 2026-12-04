@@ -854,4 +854,4 @@ export const DAFTAR_JURUSAN = [
     prospekKerja: 'Tenaga Ahli •	Usaha Layanan Wisata, Supervisor Industri, Wirausaha Mandiri',
     lanjutKuliah: 'S1 Teknik Rekayasa, Vokasi, atau Politeknik Negeri',
   },
-];v
+];
